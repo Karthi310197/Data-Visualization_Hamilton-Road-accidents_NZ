@@ -642,7 +642,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -882,7 +882,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -954,7 +954,7 @@
     "Latitude": -37.7835412042572,
     "Longitude": 175.2795642659261,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -1299,10 +1299,10 @@
     "Latitude": -37.84582367443171,
     "Longitude": 175.3068725230142,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -2589,7 +2589,7 @@
     "Latitude": -37.78069475868274,
     "Longitude": 175.3028482161769,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -2937,7 +2937,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -3057,7 +3057,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -3282,7 +3282,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -3402,7 +3402,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -3684,7 +3684,7 @@
     "Latitude": -37.79039764374904,
     "Longitude": 175.2981109616103,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -3909,7 +3909,7 @@
     "Latitude": -37.74204116061377,
     "Longitude": 175.2559953986788,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "On",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -4107,7 +4107,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -4377,7 +4377,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -5517,7 +5517,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -5592,7 +5592,7 @@
     "speedLimit of road": 10.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -6072,7 +6072,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -6102,7 +6102,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -6249,7 +6249,7 @@
     "Latitude": -37.76683807327826,
     "Longitude": 175.2902221685314,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -6432,7 +6432,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -6567,7 +6567,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -6654,10 +6654,10 @@
     "Latitude": -37.79763413353022,
     "Longitude": 175.3181123490421,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -7044,10 +7044,10 @@
     "Latitude": -37.79479899375614,
     "Longitude": 175.2658777746809,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -8037,7 +8037,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -8064,10 +8064,10 @@
     "Latitude": -37.78863601484531,
     "Longitude": 175.2916708576863,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -8214,7 +8214,7 @@
     "Latitude": -37.77253157963955,
     "Longitude": 175.2933736706221,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "On",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -8469,7 +8469,7 @@
     "Latitude": -37.79776535401929,
     "Longitude": 175.2792727362446,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -8994,10 +8994,10 @@
     "Latitude": -37.73109464950005,
     "Longitude": 175.209203043322,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -9027,7 +9027,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -9264,7 +9264,7 @@
     "Latitude": -37.7804507517813,
     "Longitude": 175.3111193912677,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -9492,7 +9492,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -9507,7 +9507,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -9894,7 +9894,7 @@
     "Latitude": -37.79057499968193,
     "Longitude": 175.2748669997232,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 1,
     "crashDirectionDescription": "Null"
@@ -10287,7 +10287,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -11022,7 +11022,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -11079,7 +11079,7 @@
     "Latitude": -37.78552332333693,
     "Longitude": 175.2717742216663,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -11439,10 +11439,10 @@
     "Latitude": -37.79188223000317,
     "Longitude": 175.2761187311116,
     "flat/Hill": "Hill Road",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -11622,7 +11622,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -11667,7 +11667,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -11817,7 +11817,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -12117,7 +12117,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -12462,7 +12462,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -12552,7 +12552,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -12612,7 +12612,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -12657,7 +12657,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -12732,7 +12732,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -12984,7 +12984,7 @@
     "Latitude": -37.79513122666837,
     "Longitude": 175.3344969781029,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -14112,7 +14112,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -14727,7 +14727,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -14814,7 +14814,7 @@
     "Latitude": -37.79380309685165,
     "Longitude": 175.3067958831876,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -15102,7 +15102,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -15582,7 +15582,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -16452,7 +16452,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -16482,7 +16482,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -16632,7 +16632,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -16677,7 +16677,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -16857,7 +16857,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -16872,7 +16872,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -16932,7 +16932,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -17427,7 +17427,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -17472,7 +17472,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2020,
@@ -17787,7 +17787,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -18027,7 +18027,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -18057,7 +18057,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -18417,7 +18417,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -18462,7 +18462,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -18792,7 +18792,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -19692,7 +19692,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -19734,10 +19734,10 @@
     "Latitude": -37.78156864320115,
     "Longitude": 175.2888097467341,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -20052,7 +20052,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -20469,7 +20469,7 @@
     "Latitude": -37.78343491500597,
     "Longitude": 175.2795526395161,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -20697,7 +20697,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -21072,7 +21072,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -21597,7 +21597,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -21642,7 +21642,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -21687,7 +21687,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -22632,7 +22632,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -22917,7 +22917,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23097,7 +23097,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23112,7 +23112,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23127,7 +23127,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23157,7 +23157,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23172,7 +23172,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23472,7 +23472,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23832,7 +23832,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -23934,10 +23934,10 @@
     "Latitude": -37.77403546887459,
     "Longitude": 175.2403401706106,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -24387,7 +24387,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -25122,7 +25122,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -25422,7 +25422,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -25467,7 +25467,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -25497,7 +25497,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -25662,7 +25662,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -25677,7 +25677,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -25992,7 +25992,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -26022,7 +26022,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -26052,7 +26052,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -26127,7 +26127,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -26604,7 +26604,7 @@
     "Latitude": -37.78060728357929,
     "Longitude": 175.2722039449316,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -26952,7 +26952,7 @@
     "speedLimit of road": 100.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -27057,7 +27057,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -27549,7 +27549,7 @@
     "Latitude": -37.76918100007619,
     "Longitude": 175.3008909998387,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -27747,7 +27747,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -28347,7 +28347,7 @@
     "speedLimit of road": 100.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -28797,7 +28797,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -29019,7 +29019,7 @@
     "Latitude": -37.77722944238847,
     "Longitude": 175.2477668003221,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "East"
@@ -29067,7 +29067,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -29652,7 +29652,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -29817,7 +29817,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -30162,7 +30162,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -30537,7 +30537,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -30882,7 +30882,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -30897,7 +30897,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -31197,7 +31197,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -31377,7 +31377,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -32199,7 +32199,7 @@
     "Latitude": -37.78549149305447,
     "Longitude": 175.2796251422244,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "On",
     "fatalCount": 0,
     "crashDirectionDescription": "South"
@@ -33204,7 +33204,7 @@
     "Latitude": -37.76953361515049,
     "Longitude": 175.2626820043677,
     "flat/Hill": "Hill Road",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -33462,7 +33462,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -33642,7 +33642,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -33807,7 +33807,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -34002,7 +34002,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -34692,7 +34692,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -34857,7 +34857,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -34902,7 +34902,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -35007,7 +35007,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -35202,7 +35202,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -35967,7 +35967,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -36402,7 +36402,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -36567,7 +36567,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -37617,7 +37617,7 @@
     "speedLimit of road": 10.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -37962,7 +37962,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2021,
@@ -38157,7 +38157,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -38202,7 +38202,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -38382,7 +38382,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -38442,7 +38442,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -38487,7 +38487,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -38592,7 +38592,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -38802,7 +38802,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -38832,7 +38832,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -39162,7 +39162,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -39372,7 +39372,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -39462,7 +39462,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -39837,7 +39837,7 @@
     "speedLimit of road": 20.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -39882,7 +39882,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -40017,7 +40017,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -40167,7 +40167,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -40182,7 +40182,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -40617,7 +40617,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -40722,7 +40722,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -40797,7 +40797,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -41097,7 +41097,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -41427,7 +41427,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -41547,7 +41547,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -41742,7 +41742,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -41877,7 +41877,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -41907,7 +41907,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -41937,7 +41937,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -42462,7 +42462,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -42522,7 +42522,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -42687,7 +42687,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -42792,7 +42792,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -42987,7 +42987,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -43149,7 +43149,7 @@
     "Latitude": -37.77513300022265,
     "Longitude": 175.2828639995196,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -43422,7 +43422,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -43467,7 +43467,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -43539,7 +43539,7 @@
     "Latitude": -37.80209178736723,
     "Longitude": 175.3113640336749,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "North"
@@ -43782,7 +43782,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -43872,7 +43872,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44082,7 +44082,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44112,7 +44112,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44217,7 +44217,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44352,7 +44352,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44577,7 +44577,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44697,7 +44697,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44877,7 +44877,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -44952,7 +44952,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -45477,7 +45477,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -45522,7 +45522,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -45627,7 +45627,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -45882,7 +45882,7 @@
     "speedLimit of road": 20.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46167,7 +46167,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46212,7 +46212,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46662,7 +46662,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46722,7 +46722,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46752,7 +46752,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46782,7 +46782,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46812,7 +46812,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -46917,7 +46917,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47007,7 +47007,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47067,7 +47067,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47142,7 +47142,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47217,7 +47217,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47247,7 +47247,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47382,7 +47382,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47487,7 +47487,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47517,7 +47517,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47622,7 +47622,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47652,7 +47652,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47802,7 +47802,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -47922,7 +47922,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48012,7 +48012,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48162,7 +48162,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48222,7 +48222,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48327,7 +48327,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48342,7 +48342,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48372,7 +48372,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48477,7 +48477,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -48657,7 +48657,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49047,7 +49047,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49392,7 +49392,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49452,7 +49452,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49557,7 +49557,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49602,7 +49602,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49617,7 +49617,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49722,7 +49722,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49857,7 +49857,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49872,7 +49872,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -49962,7 +49962,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -50127,7 +50127,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -50322,7 +50322,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -50832,7 +50832,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -50847,7 +50847,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -50862,7 +50862,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -51162,7 +51162,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -51342,7 +51342,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -51462,7 +51462,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -51672,7 +51672,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -51942,7 +51942,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -51969,10 +51969,10 @@
     "Latitude": -37.76913102055745,
     "Longitude": 175.2321142911972,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -52077,7 +52077,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -52599,10 +52599,10 @@
     "Latitude": -37.77637233567315,
     "Longitude": 175.2710397795303,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -52722,7 +52722,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53007,7 +53007,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53067,7 +53067,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53154,7 +53154,7 @@
     "Latitude": -37.77605926227854,
     "Longitude": 175.2663958633726,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -53277,7 +53277,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53322,7 +53322,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53367,7 +53367,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53487,7 +53487,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53607,7 +53607,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53622,7 +53622,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53667,7 +53667,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53682,7 +53682,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2022,
@@ -53862,7 +53862,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -54057,7 +54057,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -54132,7 +54132,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -54177,7 +54177,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -54264,10 +54264,10 @@
     "Latitude": -37.7745302683122,
     "Longitude": 175.2554155135333,
     "flat/Hill": "None",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -54342,7 +54342,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -54522,7 +54522,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -54552,7 +54552,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55152,7 +55152,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55167,7 +55167,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55212,7 +55212,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55257,7 +55257,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55437,7 +55437,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55482,7 +55482,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55512,7 +55512,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -55662,7 +55662,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56187,7 +56187,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56457,7 +56457,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56592,7 +56592,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56757,7 +56757,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56787,7 +56787,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56832,7 +56832,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56907,7 +56907,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56922,7 +56922,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -56997,7 +56997,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57027,7 +57027,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57102,7 +57102,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57204,7 +57204,7 @@
     "Latitude": -37.76633514945128,
     "Longitude": 175.3007023387638,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "On",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -57342,7 +57342,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57387,7 +57387,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57447,7 +57447,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57477,7 +57477,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57552,7 +57552,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57582,7 +57582,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57897,7 +57897,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -57957,7 +57957,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58107,7 +58107,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58182,7 +58182,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58242,7 +58242,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58257,7 +58257,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58347,7 +58347,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58437,7 +58437,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58482,7 +58482,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58602,7 +58602,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58842,7 +58842,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -58872,7 +58872,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -59007,7 +59007,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -59667,7 +59667,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 1,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -59682,7 +59682,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -59712,7 +59712,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60252,7 +60252,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60339,10 +60339,10 @@
     "Latitude": -37.76046780695467,
     "Longitude": 175.2756146693238,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60537,7 +60537,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60642,7 +60642,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60762,7 +60762,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60777,7 +60777,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60957,7 +60957,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -60972,7 +60972,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -61047,7 +61047,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -61077,7 +61077,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -61407,7 +61407,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -61542,7 +61542,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -61662,7 +61662,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -61977,7 +61977,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -62052,7 +62052,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -62172,7 +62172,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -62412,7 +62412,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -62502,7 +62502,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -62532,7 +62532,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -62757,7 +62757,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63072,7 +63072,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63237,7 +63237,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63252,7 +63252,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63432,7 +63432,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63552,7 +63552,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63567,7 +63567,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63642,7 +63642,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63717,7 +63717,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63837,7 +63837,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -63942,7 +63942,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -64257,7 +64257,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -64572,7 +64572,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -64647,7 +64647,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -64899,7 +64899,7 @@
     "Latitude": -37.77074715057909,
     "Longitude": 175.2403682087876,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "On",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -65142,7 +65142,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -65277,7 +65277,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -65307,7 +65307,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -65652,7 +65652,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -65727,7 +65727,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -65832,7 +65832,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -65982,7 +65982,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -66582,7 +66582,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -66912,7 +66912,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -67002,7 +67002,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -67107,7 +67107,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -67497,7 +67497,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -67557,7 +67557,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -67602,7 +67602,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -67737,7 +67737,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2023,
@@ -68577,7 +68577,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -68862,7 +68862,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69012,7 +69012,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69252,7 +69252,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69342,7 +69342,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69387,7 +69387,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69462,7 +69462,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69597,7 +69597,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69642,7 +69642,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -69807,7 +69807,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70032,7 +70032,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70047,7 +70047,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70137,7 +70137,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70242,7 +70242,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70347,7 +70347,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70452,7 +70452,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70602,7 +70602,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70767,7 +70767,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -70902,7 +70902,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71007,7 +71007,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71022,7 +71022,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71232,7 +71232,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71427,7 +71427,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71487,7 +71487,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71772,7 +71772,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71847,7 +71847,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -71889,7 +71889,7 @@
     "Latitude": -37.7973267259525,
     "Longitude": 175.2354126609751,
     "flat/Hill": "Flat",
-    "speedLimit of road": NaN,
+    "speedLimit of road": 0,
     "streetLight": "Off",
     "fatalCount": 0,
     "crashDirectionDescription": "Null"
@@ -71982,7 +71982,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -72237,7 +72237,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -72462,7 +72462,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -72612,7 +72612,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -72672,7 +72672,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -72852,7 +72852,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -72942,7 +72942,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -73227,7 +73227,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -73392,7 +73392,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -73497,7 +73497,7 @@
     "speedLimit of road": 100.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -73617,7 +73617,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74127,7 +74127,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74172,7 +74172,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74187,7 +74187,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74337,7 +74337,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74607,7 +74607,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74652,7 +74652,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74727,7 +74727,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -74952,7 +74952,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75072,7 +75072,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75162,7 +75162,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75237,7 +75237,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75402,7 +75402,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75447,7 +75447,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75492,7 +75492,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75567,7 +75567,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75747,7 +75747,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75957,7 +75957,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -75987,7 +75987,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -76167,7 +76167,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -76437,7 +76437,7 @@
     "speedLimit of road": 40.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -76512,7 +76512,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -76557,7 +76557,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -76707,7 +76707,7 @@
     "speedLimit of road": 30.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -76797,7 +76797,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -76977,7 +76977,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -77187,7 +77187,7 @@
     "speedLimit of road": 80.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -77217,7 +77217,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -77277,7 +77277,7 @@
     "speedLimit of road": 60.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2024,
@@ -77442,7 +77442,7 @@
     "speedLimit of road": 50.0,
     "streetLight": "None",
     "fatalCount": 0,
-    "crashDirectionDescription": NaN
+    "crashDirectionDescription": 0
   },
   {
     "crashYear": 2025,
